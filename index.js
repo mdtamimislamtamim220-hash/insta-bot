@@ -1,4 +1,5 @@
-const { default: InstagramChatAPI } = require('neokex-ica');
+const icaModule = require('ica-neokex');
+const InstagramChatAPI = icaModule.default || icaModule.InstagramChatAPI || icaModule;
 const fs = require('fs');
 const config = require('./config');
 const logger = require('./utils/logger');
